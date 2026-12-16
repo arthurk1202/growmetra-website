@@ -1,0 +1,3314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Growmetra — A unique system meant for aesthetic clinics</title>
+  <meta
+    name="description"
+    content="Growmetra — a unique system built for aesthetic clinic growth. Compliant Meta advertising, instant lead calls and a personalised booking dashboard."
+  />
+  <meta property="og:title" content="Growmetra — A unique system meant for aesthetic clinics" />
+  <meta
+    property="og:description"
+    content="Built and engineered specifically for aesthetic clinic growth. Compliant Meta advertising, leads called within minutes, booked into your personalised dashboard."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0f'/%3E%3Crect x='36' y='38' width='14' height='14' fill='%236366f1'/%3E%3C/svg%3E"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap');
+
+    :root {
+      --gm-font-display: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --gm-font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --gm-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+      --gm-ink: #0d0d0f;
+      --gm-ink-soft: #17171c;
+      --gm-paper: #f1f1f2;
+      --gm-line: #e4e4e7;
+      --gm-brand: #6366f1;
+      --gm-brand-dark: #4f46e5;
+      --gm-brand-light: #c7d2fe;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: var(--gm-ink);
+      font-family: var(--gm-font-sans);
+    }
+
+    /* Scoped root so pasting into any HTML embed box stays immune to host styles */
+    #gm-site {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      background-color: #ffffff;
+      color: var(--gm-ink);
+      font-family: var(--gm-font-sans);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    #gm-site *,
+    #gm-site *::before,
+    #gm-site *::after {
+      box-sizing: border-box;
+    }
+
+    #gm-site ::selection {
+      background-color: var(--gm-brand);
+      color: #ffffff;
+    }
+
+    #gm-site :where(h1, h2, h3, h4, p, ul, ol, li) {
+      margin: 0;
+      padding: 0;
+    }
+
+    #gm-site :where(ul, ol) {
+      list-style: none;
+    }
+
+    #gm-site :where(a) {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    #gm-site :where(button) {
+      font-family: inherit;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      color: inherit;
+    }
+
+    /* ---------- Typography helpers ---------- */
+    #gm-site .gm-display {
+      font-family: var(--gm-font-display);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+
+    #gm-site .gm-wordmark {
+      font-family: var(--gm-font-display);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      display: inline-flex;
+      align-items: baseline;
+      user-select: none;
+    }
+
+    #gm-site .gm-wordmark--md { font-size: 30px; }
+    #gm-site .gm-wordmark--lg { font-size: 42px; }
+    #gm-site .gm-wordmark--ink { color: var(--gm-ink); }
+    #gm-site .gm-wordmark--light { color: #f1f1f2; }
+
+    #gm-site .gm-wordmark__dot {
+      display: inline-block;
+      width: 0.165em;
+      height: 0.165em;
+      margin-left: 0.055em;
+      background-color: var(--gm-brand);
+      flex-shrink: 0;
+    }
+
+    #gm-site .gm-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-eyebrow--light {
+      color: var(--gm-brand-light);
+    }
+
+    /* ---------- Layout container ---------- */
+    #gm-site .gm-container {
+      width: 100%;
+      max-width: 1180px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-container {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+    }
+
+    /* ---------- Decorative backgrounds & motion ---------- */
+    #gm-site .gm-grid-paper {
+      background-image:
+        linear-gradient(to right, rgba(10, 10, 12, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(10, 10, 12, 0.055) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    #gm-site .gm-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    #gm-site .gm-dotted {
+      background-image: radial-gradient(rgba(99, 102, 241, 0.35) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    #gm-site .gm-reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition:
+        opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+
+    #gm-site .gm-reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @keyframes gm-pulse-ring {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.55;
+      }
+      70%, 100% {
+        transform: scale(1.7);
+        opacity: 0;
+      }
+    }
+
+    #gm-site .gm-pulse-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+    }
+
+    #gm-site .gm-pulse-ring::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.45);
+      animation: gm-pulse-ring 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    @keyframes gm-marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-33.3333%); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #gm-site .gm-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      #gm-site .gm-pulse-ring::after {
+        animation: none;
+        opacity: 0;
+      }
+    }
+
+    /* ---------- Header ---------- */
+    #gm-site .gm-header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      height: 76px;
+      border-bottom: 1px solid transparent;
+      background-color: rgba(255, 255, 255, 0);
+      transition: background-color 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
+    }
+
+    #gm-site .gm-header.is-scrolled,
+    #gm-site .gm-header.is-menu-open {
+      border-bottom-color: var(--gm-line);
+      background-color: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+    }
+
+    #gm-site .gm-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 75px;
+    }
+
+    #gm-site .gm-nav {
+      display: none;
+      align-items: center;
+      gap: 32px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-nav {
+        display: flex;
+      }
+    }
+
+    #gm-site .gm-nav__link {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.65);
+      transition: color 0.2s ease;
+    }
+
+    #gm-site .gm-nav__link:hover {
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-header__actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    #gm-site .gm-header__cta {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 10px 20px;
+      font-size: 14.5px;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    #gm-site .gm-header__cta:hover {
+      background-color: var(--gm-brand-dark);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-header__cta {
+        display: inline-flex;
+      }
+    }
+
+    #gm-site .gm-burger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 9999px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-burger {
+        display: none;
+      }
+    }
+
+    #gm-site .gm-burger__box {
+      position: relative;
+      display: block;
+      width: 16px;
+      height: 12px;
+    }
+
+    #gm-site .gm-burger__line {
+      position: absolute;
+      left: 0;
+      width: 16px;
+      height: 1.5px;
+      background-color: var(--gm-ink);
+      transition: top 0.3s ease, transform 0.3s ease;
+    }
+
+    #gm-site .gm-burger__line--top { top: 0; }
+    #gm-site .gm-burger__line--bottom { top: 10.5px; }
+
+    #gm-site .gm-header.is-menu-open .gm-burger__line--top {
+      top: 5.25px;
+      transform: rotate(45deg);
+    }
+
+    #gm-site .gm-header.is-menu-open .gm-burger__line--bottom {
+      top: 5.25px;
+      transform: rotate(-45deg);
+    }
+
+    #gm-site .gm-drawer {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      overflow: hidden;
+      max-height: 0;
+      border-bottom: 0 solid var(--gm-line);
+      background-color: #ffffff;
+      box-shadow: 0 24px 48px -24px rgba(10, 10, 12, 0.18);
+      transition: max-height 0.4s ease;
+    }
+
+    #gm-site .gm-header.is-menu-open .gm-drawer {
+      max-height: 420px;
+      border-bottom-width: 1px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-drawer {
+        display: none;
+      }
+    }
+
+    #gm-site .gm-drawer__inner {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px 20px;
+    }
+
+    #gm-site .gm-drawer__link {
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.8);
+      transition: background-color 0.2s ease;
+    }
+
+    #gm-site .gm-drawer__link:hover {
+      background-color: var(--gm-paper);
+    }
+
+    #gm-site .gm-drawer__cta {
+      margin-top: 8px;
+      border-radius: 9999px;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    /* ---------- Hero ---------- */
+    #gm-site .gm-hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #ffffff;
+      margin-top: -76px;
+      padding-top: 132px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-hero {
+        padding-top: 150px;
+      }
+    }
+
+    #gm-site .gm-hero__grid {
+      pointer-events: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 560px;
+      -webkit-mask-image: radial-gradient(70% 60% at 50% 0%, #000000, transparent);
+      mask-image: radial-gradient(70% 60% at 50% 0%, #000000, transparent);
+    }
+
+    #gm-site .gm-hero__orb {
+      pointer-events: none;
+      position: absolute;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.1);
+    }
+
+    #gm-site .gm-hero__orb--left {
+      left: -160px;
+      top: -120px;
+      width: 420px;
+      height: 420px;
+      filter: blur(120px);
+    }
+
+    #gm-site .gm-hero__orb--right {
+      right: -160px;
+      top: 80px;
+      width: 380px;
+      height: 380px;
+      filter: blur(130px);
+    }
+
+    #gm-site .gm-hero__center {
+      position: relative;
+      max-width: 880px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    #gm-site .gm-pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 9999px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: rgba(13, 13, 15, 0.6);
+      box-shadow: 0 1px 0 rgba(10, 10, 12, 0.04);
+    }
+
+    #gm-site .gm-pill-badge__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: var(--gm-brand);
+    }
+
+    #gm-site .gm-hero__title {
+      margin-top: 24px;
+      font-size: 42px;
+      color: var(--gm-ink);
+      text-wrap: balance;
+    }
+
+    #gm-site .gm-hero__accent {
+      position: relative;
+      color: var(--gm-brand-dark);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-hero__title {
+        font-size: 62px;
+      }
+      #gm-site .gm-hero__accent {
+        white-space: nowrap;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-hero__title {
+        font-size: 74px;
+      }
+    }
+
+    #gm-site .gm-hero__sub {
+      max-width: 640px;
+      margin: 24px auto 0;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-hero__sub {
+        font-size: 21px;
+      }
+    }
+
+    #gm-site .gm-hero__body {
+      max-width: 760px;
+      margin: 28px auto 0;
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: rgba(13, 13, 15, 0.75);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-hero__body {
+        font-size: 16.5px;
+      }
+    }
+
+    #gm-site .gm-hero__ctas {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-hero__ctas {
+        flex-direction: row;
+      }
+    }
+
+    #gm-site .gm-btn-primary {
+      display: inline-flex;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 9999px;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 16px 28px;
+      font-size: 15.5px;
+      font-weight: 600;
+      transition: background-color 0.25s ease;
+    }
+
+    #gm-site .gm-btn-primary:hover {
+      background-color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-btn-primary__arrow {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+
+    #gm-site .gm-btn-primary:hover .gm-btn-primary__arrow {
+      transform: translateX(4px);
+    }
+
+    #gm-site .gm-btn-secondary {
+      display: inline-flex;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      border: 1px solid rgba(13, 13, 15, 0.15);
+      background-color: #ffffff;
+      color: var(--gm-ink);
+      padding: 16px 28px;
+      font-size: 15.5px;
+      font-weight: 600;
+      transition: border-color 0.25s ease;
+    }
+
+    #gm-site .gm-btn-secondary:hover {
+      border-color: rgba(13, 13, 15, 0.4);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-btn-primary,
+      #gm-site .gm-btn-secondary {
+        width: auto;
+      }
+    }
+
+    #gm-site .gm-trust-list {
+      margin-top: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      column-gap: 28px;
+      row-gap: 12px;
+    }
+
+    #gm-site .gm-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.55);
+    }
+
+    #gm-site .gm-trust-check {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.15);
+      color: var(--gm-brand-dark);
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    /* ---------- Dashboard Mockup ---------- */
+    #gm-site .gm-mockup-wrap {
+      position: relative;
+      margin-top: 64px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-mockup-wrap {
+        margin-top: 80px;
+      }
+    }
+
+    #gm-site .gm-mockup-glow {
+      pointer-events: none;
+      position: absolute;
+      left: 32px;
+      right: 32px;
+      bottom: -40px;
+      height: 160px;
+      border-radius: 40px;
+      background-color: rgba(99, 102, 241, 0.2);
+      filter: blur(80px);
+    }
+
+    #gm-site .gm-mockup {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      box-shadow: 0 40px 80px -40px rgba(10, 10, 12, 0.35);
+    }
+
+    #gm-site .gm-mockup__chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--gm-line);
+      background-color: rgba(241, 241, 242, 0.7);
+      padding: 12px 16px;
+    }
+
+    #gm-site .gm-mockup__dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #gm-site .gm-mockup__dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 9999px;
+      background-color: rgba(13, 13, 15, 0.15);
+    }
+
+    #gm-site .gm-mockup__dot--brand {
+      background-color: rgba(99, 102, 241, 0.7);
+    }
+
+    #gm-site .gm-mockup__title {
+      display: none;
+      margin-left: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: rgba(13, 13, 15, 0.5);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-mockup__title {
+        display: block;
+      }
+    }
+
+    #gm-site .gm-mockup__live {
+      border-radius: 9999px;
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      background-color: rgba(99, 102, 241, 0.1);
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-mockup__body {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 768px) {
+      #gm-site .gm-mockup__body {
+        grid-template-columns: 1fr 220px;
+      }
+    }
+
+    #gm-site .gm-mockup__main {
+      border-bottom: 1px solid var(--gm-line);
+    }
+
+    @media (min-width: 768px) {
+      #gm-site .gm-mockup__main {
+        border-bottom: none;
+        border-right: 1px solid var(--gm-line);
+      }
+    }
+
+    #gm-site .gm-mockup__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px 20px 0;
+    }
+
+    #gm-site .gm-mockup__kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: rgba(13, 13, 15, 0.4);
+    }
+
+    #gm-site .gm-mockup__big {
+      margin-top: 4px;
+      font-size: 34px;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-mockup__big-sub {
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(13, 13, 15, 0.4);
+    }
+
+    #gm-site .gm-mockup__active-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 9999px;
+      border: 1px solid var(--gm-line);
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-mockup__pulse-wrap {
+      position: relative;
+      display: flex;
+      width: 6px;
+      height: 6px;
+    }
+
+    #gm-site .gm-mockup__pulse-core {
+      position: relative;
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: var(--gm-brand);
+    }
+
+    #gm-site .gm-chart {
+      padding: 16px 20px 0;
+    }
+
+    #gm-site .gm-chart__bars {
+      display: flex;
+      align-items: flex-end;
+      height: 96px;
+      gap: 6px;
+    }
+
+    #gm-site .gm-chart__col {
+      flex: 1;
+    }
+
+    #gm-site .gm-chart__bar {
+      width: 100%;
+      border-top-left-radius: 3px;
+      border-top-right-radius: 3px;
+      background-color: rgba(13, 13, 15, 0.12);
+      transition: background-color 0.7s ease, height 0.7s ease;
+    }
+
+    #gm-site .gm-chart__bar.is-active {
+      background-color: var(--gm-brand);
+    }
+
+    #gm-site .gm-chart__axis {
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(13, 13, 15, 0.35);
+    }
+
+    #gm-site .gm-leads {
+      padding: 16px 20px 20px;
+    }
+
+    #gm-site .gm-leads__header {
+      display: none;
+      grid-template-columns: 1.4fr 1.6fr 78px 68px;
+      gap: 12px;
+      padding-bottom: 8px;
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(13, 13, 15, 0.35);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-leads__header {
+        display: grid;
+      }
+    }
+
+    #gm-site .gm-leads__row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-top: 1px solid var(--gm-line);
+    }
+
+    #gm-site .gm-leads__row:first-child {
+      border-top: none;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-leads__row {
+        grid-template-columns: 1.4fr 1.6fr 78px 68px;
+      }
+    }
+
+    #gm-site .gm-leads__person {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #gm-site .gm-leads__avatar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background-color: var(--gm-paper);
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(13, 13, 15, 0.7);
+      flex-shrink: 0;
+    }
+
+    #gm-site .gm-leads__name {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-leads__consult {
+      display: none;
+      font-size: 12.5px;
+      color: rgba(13, 13, 15, 0.55);
+    }
+
+    #gm-site .gm-leads__time {
+      display: none;
+      font-family: var(--gm-font-mono);
+      font-size: 12px;
+      color: rgba(13, 13, 15, 0.45);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-leads__consult,
+      #gm-site .gm-leads__time {
+        display: block;
+      }
+    }
+
+    #gm-site .gm-status {
+      justify-self: start;
+      border-radius: 9999px;
+      border: 1px solid transparent;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    #gm-site .gm-status--booked {
+      background-color: rgba(99, 102, 241, 0.12);
+      color: var(--gm-brand-dark);
+      border-color: rgba(99, 102, 241, 0.25);
+    }
+
+    #gm-site .gm-status--incall {
+      background-color: rgba(245, 158, 11, 0.12);
+      color: #b45309;
+      border-color: rgba(245, 158, 11, 0.25);
+    }
+
+    #gm-site .gm-status--called {
+      background-color: rgba(13, 13, 15, 0.06);
+      color: rgba(13, 13, 15, 0.6);
+      border-color: rgba(13, 13, 15, 0.1);
+    }
+
+    #gm-site .gm-mockup__side {
+      background-color: rgba(241, 241, 242, 0.6);
+      padding: 20px;
+    }
+
+    #gm-site .gm-mockup__speed {
+      margin-top: 8px;
+      font-size: 28px;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-mockup__speed-note {
+      margin-top: 4px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: rgba(13, 13, 15, 0.5);
+    }
+
+    #gm-site .gm-mockup__stats {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #gm-site .gm-mockup__stat {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 12px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      padding: 10px 12px;
+    }
+
+    #gm-site .gm-mockup__stat-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-mockup__stat-val {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-mockup__month {
+      margin-top: 20px;
+      border-radius: 12px;
+      background-color: var(--gm-ink);
+      padding: 12px 14px;
+    }
+
+    #gm-site .gm-mockup__month-kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    #gm-site .gm-mockup__month-val {
+      margin-top: 4px;
+      font-size: 22px;
+      color: #ffffff;
+    }
+
+    #gm-site .gm-mockup__month-sub {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* ---------- Marquee Band ---------- */
+    #gm-site .gm-band-wrap {
+      margin-top: 96px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-band-wrap {
+        margin-top: 112px;
+      }
+    }
+
+    #gm-site .gm-band {
+      overflow: hidden;
+      border-top: 1px solid var(--gm-line);
+      border-bottom: 1px solid var(--gm-line);
+      background-color: var(--gm-paper);
+      padding: 16px 0;
+    }
+
+    #gm-site .gm-band__track {
+      display: flex;
+      width: max-content;
+      gap: 40px;
+      animation: gm-marquee 38s linear infinite;
+    }
+
+    #gm-site .gm-band__item {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    #gm-site .gm-band__text {
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: rgba(13, 13, 15, 0.45);
+    }
+
+    #gm-site .gm-band__sq {
+      width: 6px;
+      height: 6px;
+      background-color: var(--gm-brand);
+      flex-shrink: 0;
+    }
+
+    /* ---------- System Section ---------- */
+    #gm-site .gm-section {
+      position: relative;
+      background-color: #ffffff;
+      padding: 96px 0;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-section {
+        padding: 128px 0;
+      }
+    }
+
+    #gm-site .gm-section__intro {
+      max-width: 720px;
+    }
+
+    #gm-site .gm-section__title {
+      margin-top: 16px;
+      font-size: 36px;
+      color: var(--gm-ink);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-section__title--lg {
+        font-size: 52px;
+      }
+      #gm-site .gm-section__title--md {
+        font-size: 48px;
+      }
+      #gm-site .gm-section__title--sm {
+        font-size: 46px;
+      }
+    }
+
+    #gm-site .gm-section__lead {
+      margin-top: 20px;
+      max-width: 620px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-steps {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-steps {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    #gm-site .gm-step-card {
+      position: relative;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      padding: 28px;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #gm-site .gm-step-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(13, 13, 15, 0.25);
+      box-shadow: 0 24px 60px -32px rgba(10, 10, 12, 0.35);
+    }
+
+    #gm-site .gm-step-card__dots {
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    #gm-site .gm-step-card:hover .gm-step-card__dots {
+      opacity: 1;
+    }
+
+    #gm-site .gm-step-card__inner {
+      position: relative;
+    }
+
+    #gm-site .gm-step-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    #gm-site .gm-step-card__num {
+      font-size: 13px;
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-step-card__pip {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: rgba(13, 13, 15, 0.1);
+      transition: background-color 0.3s ease;
+    }
+
+    #gm-site .gm-step-card:hover .gm-step-card__pip {
+      background-color: var(--gm-brand);
+    }
+
+    #gm-site .gm-step-card__title {
+      margin-top: 24px;
+      font-size: 23px;
+      line-height: 1.18;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-step-card__body {
+      margin-top: 14px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-step-card__tags {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #gm-site .gm-tag {
+      border-radius: 9999px;
+      border: 1px solid var(--gm-line);
+      background-color: var(--gm-paper);
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.55);
+    }
+
+    #gm-site .gm-included {
+      margin-top: 80px;
+      border-radius: 24px;
+      border: 1px solid var(--gm-line);
+      background-color: var(--gm-paper);
+      padding: 32px 24px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-included {
+        padding: 44px 40px;
+      }
+    }
+
+    #gm-site .gm-included__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    #gm-site .gm-included__title {
+      font-size: 27px;
+      color: var(--gm-ink);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-included__title {
+        font-size: 32px;
+      }
+    }
+
+    #gm-site .gm-included__sub {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.45);
+    }
+
+    #gm-site .gm-included__grid {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      overflow: hidden;
+      border-radius: 16px;
+      border: 1px solid var(--gm-line);
+      background-color: var(--gm-line);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-included__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-included__grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    #gm-site .gm-included__cell {
+      background-color: #ffffff;
+      padding: 24px;
+    }
+
+    #gm-site .gm-included__cell-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-included__cell-body {
+      margin-top: 8px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.55);
+    }
+
+    /* ---------- Speed to Lead (Dark Band) ---------- */
+    #gm-site .gm-speed {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 96px 0;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-speed {
+        padding: 128px 0;
+      }
+    }
+
+    #gm-site .gm-speed__grid-bg {
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      opacity: 0.7;
+      -webkit-mask-image: radial-gradient(80% 70% at 50% 40%, #000000, transparent);
+      mask-image: radial-gradient(80% 70% at 50% 40%, #000000, transparent);
+    }
+
+    #gm-site .gm-speed__orb-left {
+      pointer-events: none;
+      position: absolute;
+      left: -128px;
+      top: 33%;
+      width: 420px;
+      height: 420px;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.25);
+      filter: blur(140px);
+    }
+
+    #gm-site .gm-speed__orb-right {
+      pointer-events: none;
+      position: absolute;
+      right: -96px;
+      bottom: 0;
+      width: 320px;
+      height: 320px;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.2);
+      filter: blur(130px);
+    }
+
+    #gm-site .gm-speed__layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: 56px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-speed__layout {
+        grid-template-columns: 1.05fr 1fr;
+      }
+    }
+
+    #gm-site .gm-speed__stat-row {
+      margin-top: 24px;
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    #gm-site .gm-speed__21x {
+      font-size: 110px;
+      line-height: 1;
+      color: var(--gm-brand);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-speed__21x {
+        font-size: 150px;
+      }
+    }
+
+    #gm-site .gm-speed__21x-caption {
+      max-width: 150px;
+      padding-bottom: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.25;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    #gm-site .gm-speed__quote {
+      margin-top: 32px;
+      max-width: 560px;
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-speed__quote {
+        font-size: 22px;
+      }
+    }
+
+    #gm-site .gm-speed__sub {
+      margin-top: 20px;
+      max-width: 520px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    #gm-site .gm-speed__cta {
+      margin-top: 36px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 9999px;
+      background-color: #ffffff;
+      color: var(--gm-ink);
+      padding: 14px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    #gm-site .gm-speed__cta:hover {
+      background-color: var(--gm-brand);
+      color: #ffffff;
+    }
+
+    #gm-site .gm-timeline-card {
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background-color: rgba(255, 255, 255, 0.04);
+      padding: 24px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-timeline-card {
+        padding: 32px;
+      }
+    }
+
+    #gm-site .gm-timeline-card__kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    #gm-site .gm-timeline {
+      margin-top: 28px;
+    }
+
+    #gm-site .gm-timeline__item {
+      position: relative;
+      display: flex;
+      gap: 16px;
+      padding-bottom: 32px;
+    }
+
+    #gm-site .gm-timeline__item:last-child {
+      padding-bottom: 0;
+    }
+
+    #gm-site .gm-timeline__line {
+      position: absolute;
+      left: 13px;
+      top: 32px;
+      height: calc(100% - 24px);
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    #gm-site .gm-timeline__badge {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background-color: var(--gm-ink);
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    #gm-site .gm-timeline__label {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    #gm-site .gm-timeline__after {
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* ---------- Compliance Section ---------- */
+    #gm-site .gm-compliance__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-compliance__grid {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 64px;
+      }
+      #gm-site .gm-compliance__sticky {
+        position: sticky;
+        top: 112px;
+      }
+    }
+
+    #gm-site .gm-compliance__copy {
+      margin-top: 24px;
+      font-size: 16.5px;
+      line-height: 1.75;
+      color: rgba(13, 13, 15, 0.7);
+    }
+
+    #gm-site .gm-compliance__note {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--gm-line);
+      background-color: var(--gm-paper);
+      padding: 16px 20px;
+    }
+
+    #gm-site .gm-compliance__spark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.12);
+      font-size: 15px;
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-compliance__note-text {
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: rgba(13, 13, 15, 0.65);
+    }
+
+    #gm-site .gm-guardrails {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    #gm-site .gm-guardrail {
+      border-radius: 20px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      padding: 28px;
+      transition: border-color 0.3s ease, background-color 0.3s ease;
+    }
+
+    #gm-site .gm-guardrail:hover {
+      border-color: rgba(99, 102, 241, 0.4);
+      background-color: var(--gm-paper);
+    }
+
+    #gm-site .gm-guardrail__row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    #gm-site .gm-guardrail__num {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-guardrail__title {
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-guardrail__body {
+      margin-top: 10px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-treatments-box {
+      border-radius: 20px;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 28px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-treatments-box {
+        padding: 32px;
+      }
+    }
+
+    #gm-site .gm-treatments-box__kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    #gm-site .gm-treatments-box__pills {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #gm-site .gm-treatment-pill {
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* ---------- Fit Check Section ---------- */
+    #gm-site .gm-fit-section {
+      background-color: #ffffff;
+      padding-bottom: 96px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-fit-section {
+        padding-bottom: 128px;
+      }
+    }
+
+    #gm-site .gm-fit__intro {
+      max-width: 640px;
+    }
+
+    #gm-site .gm-fit__grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-fit__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    #gm-site .gm-fit-card {
+      height: 100%;
+      border-radius: 22px;
+      padding: 28px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-fit-card {
+        padding: 36px;
+      }
+    }
+
+    #gm-site .gm-fit-card--yes {
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      background-color: var(--gm-paper);
+    }
+
+    #gm-site .gm-fit-card--no {
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+    }
+
+    #gm-site .gm-fit-card__head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    #gm-site .gm-fit-card__icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 9999px;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    #gm-site .gm-fit-card__icon--yes {
+      background-color: var(--gm-brand);
+      color: #ffffff;
+    }
+
+    #gm-site .gm-fit-card__icon--no {
+      border: 1px solid rgba(13, 13, 15, 0.2);
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-fit-card__title {
+      font-size: 21px;
+      color: var(--gm-ink);
+    }
+
+    #gm-site .gm-fit-card__title--muted {
+      color: rgba(13, 13, 15, 0.8);
+    }
+
+    #gm-site .gm-fit-card__list {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    #gm-site .gm-fit-card__item {
+      display: flex;
+      gap: 12px;
+      font-size: 15px;
+      line-height: 1.4;
+      color: rgba(13, 13, 15, 0.75);
+    }
+
+    #gm-site .gm-fit-card__item--muted {
+      color: rgba(13, 13, 15, 0.55);
+    }
+
+    #gm-site .gm-fit-card__bullet {
+      margin-top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: var(--gm-brand);
+      flex-shrink: 0;
+    }
+
+    #gm-site .gm-fit-card__bullet--muted {
+      background-color: rgba(13, 13, 15, 0.25);
+    }
+
+    #gm-site .gm-fit-banner {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-radius: 22px;
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 32px 28px;
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-fit-banner {
+        flex-direction: row;
+        padding: 32px 40px;
+        text-align: left;
+      }
+    }
+
+    #gm-site .gm-fit-banner__text {
+      max-width: 520px;
+      font-size: 24px;
+      line-height: 1.18;
+      color: #ffffff;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-fit-banner__text {
+        font-size: 28px;
+      }
+    }
+
+    #gm-site .gm-fit-banner__btn {
+      flex-shrink: 0;
+      border-radius: 9999px;
+      background-color: var(--gm-brand);
+      color: #ffffff;
+      padding: 14px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    #gm-site .gm-fit-banner__btn:hover {
+      background-color: #ffffff;
+      color: var(--gm-ink);
+    }
+
+    /* ---------- FAQ Section ---------- */
+    #gm-site .gm-faq__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-faq__grid {
+        grid-template-columns: 0.7fr 1.3fr;
+        gap: 64px;
+      }
+    }
+
+    #gm-site .gm-faq__call {
+      margin-top: 20px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-faq__call-link {
+      font-weight: 600;
+      color: var(--gm-ink);
+      text-decoration: underline;
+      text-decoration-color: var(--gm-brand);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    #gm-site .gm-accordion {
+      border-top: 1px solid var(--gm-line);
+      border-bottom: 1px solid var(--gm-line);
+    }
+
+    #gm-site .gm-accordion__item + .gm-accordion__item {
+      border-top: 1px solid var(--gm-line);
+    }
+
+    #gm-site .gm-accordion__btn {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 24px 0;
+      text-align: left;
+    }
+
+    #gm-site .gm-accordion__q {
+      font-size: 16.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--gm-ink);
+      transition: color 0.25s ease;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-accordion__q {
+        font-size: 18px;
+      }
+    }
+
+    #gm-site .gm-accordion__item.is-open .gm-accordion__q {
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-accordion__icon {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      border-radius: 9999px;
+      border: 1px solid var(--gm-line);
+      color: rgba(13, 13, 15, 0.5);
+      transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    }
+
+    #gm-site .gm-accordion__item.is-open .gm-accordion__icon {
+      transform: rotate(45deg);
+      border-color: var(--gm-brand);
+      background-color: var(--gm-brand);
+      color: #ffffff;
+    }
+
+    #gm-site .gm-accordion__plus-h {
+      position: absolute;
+      width: 12px;
+      height: 1.5px;
+      background-color: currentColor;
+    }
+
+    #gm-site .gm-accordion__plus-v {
+      position: absolute;
+      width: 1.5px;
+      height: 12px;
+      background-color: currentColor;
+    }
+
+    #gm-site .gm-accordion__panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      overflow: hidden;
+      transition: grid-template-rows 0.4s ease-out, opacity 0.4s ease-out, padding-bottom 0.4s ease-out;
+    }
+
+    #gm-site .gm-accordion__item.is-open .gm-accordion__panel {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      padding-bottom: 24px;
+    }
+
+    #gm-site .gm-accordion__a {
+      overflow: hidden;
+      max-width: 640px;
+      font-size: 15px;
+      line-height: 1.75;
+      color: rgba(13, 13, 15, 0.65);
+    }
+
+    /* ---------- Booking Section ---------- */
+    #gm-site .gm-booking {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--gm-paper);
+      padding: 96px 0;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-booking {
+        padding: 128px 0;
+      }
+    }
+
+    #gm-site .gm-booking__grid-bg {
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      opacity: 0.6;
+    }
+
+    #gm-site .gm-booking__orb {
+      pointer-events: none;
+      position: absolute;
+      left: 50%;
+      top: 40px;
+      width: 600px;
+      height: 300px;
+      transform: translateX(-50%);
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.12);
+      filter: blur(120px);
+    }
+
+    #gm-site .gm-booking__head {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    #gm-site .gm-booking__title {
+      margin-top: 16px;
+      font-size: 36px;
+      color: var(--gm-ink);
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-booking__title {
+        font-size: 52px;
+      }
+    }
+
+    #gm-site .gm-booking__sub {
+      max-width: 560px;
+      margin: 24px auto 0;
+      font-size: 16px;
+      line-height: 1.65;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-booking__card-wrap {
+      position: relative;
+      max-width: 880px;
+      margin: 48px auto 0;
+    }
+
+    #gm-site .gm-booking__card {
+      overflow: hidden;
+      border-radius: 24px;
+      border: 1px solid var(--gm-line);
+      background-color: #ffffff;
+      padding: 12px;
+      box-shadow: 0 40px 90px -50px rgba(10, 10, 12, 0.45);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-booking__card {
+        padding: 20px;
+      }
+    }
+
+    #gm-site .gm-booking__bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px 16px;
+    }
+
+    #gm-site .gm-booking__bar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #gm-site .gm-booking__bar-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: var(--gm-brand);
+    }
+
+    #gm-site .gm-booking__bar-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(13, 13, 15, 0.7);
+    }
+
+    #gm-site .gm-booking__bar-meta {
+      display: none;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.4);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-booking__bar-meta {
+        display: block;
+      }
+    }
+
+    #gm-site .gm-questions {
+      position: relative;
+      max-width: 880px;
+      margin: 40px auto 0;
+    }
+
+    #gm-site .gm-questions__box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      border-radius: 16px;
+      border: 1px solid var(--gm-line);
+      background-color: rgba(255, 255, 255, 0.7);
+      padding: 20px 24px;
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-questions__box {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    #gm-site .gm-questions__left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    #gm-site .gm-questions__icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      background-color: rgba(99, 102, 241, 0.12);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--gm-brand-dark);
+      flex-shrink: 0;
+    }
+
+    #gm-site .gm-questions__label {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: rgba(13, 13, 15, 0.6);
+    }
+
+    #gm-site .gm-questions__links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-questions__links {
+        flex-direction: row;
+        gap: 24px;
+      }
+    }
+
+    #gm-site .gm-questions__link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--gm-ink);
+      transition: color 0.2s ease;
+    }
+
+    #gm-site .gm-questions__link:hover {
+      color: var(--gm-brand-dark);
+    }
+
+    #gm-site .gm-questions__sep {
+      display: none;
+      width: 1px;
+      height: 16px;
+      background-color: var(--gm-line);
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-questions__sep {
+        display: block;
+      }
+    }
+
+    /* ---------- Footer ---------- */
+    #gm-site .gm-footer {
+      background-color: var(--gm-ink);
+      color: #ffffff;
+      padding: 64px 0 40px;
+    }
+
+    #gm-site .gm-footer__top {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 40px;
+    }
+
+    @media (min-width: 1024px) {
+      #gm-site .gm-footer__top {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    #gm-site .gm-footer__brand {
+      max-width: 380px;
+    }
+
+    #gm-site .gm-footer__desc {
+      margin-top: 20px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    #gm-site .gm-footer__cols {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-footer__cols {
+        gap: 64px;
+      }
+    }
+
+    #gm-site .gm-footer__col-title {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    #gm-site .gm-footer__list {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #gm-site .gm-footer__link {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.7);
+      transition: color 0.2s ease;
+    }
+
+    #gm-site .gm-footer__link:hover {
+      color: var(--gm-brand-light);
+    }
+
+    #gm-site .gm-footer__bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 28px;
+    }
+
+    @media (min-width: 640px) {
+      #gm-site .gm-footer__bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    #gm-site .gm-footer__copy {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    #gm-site .gm-footer__dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-left: 4px;
+      transform: translateY(-1px);
+      background-color: var(--gm-brand);
+    }
+  </style>
+  <noscript>
+    <style>
+      #gm-site .gm-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div id="gm-site" class="gm-site">
+    <!-- ==================== HEADER ==================== -->
+    <header class="gm-header" id="gm-header">
+      <div class="gm-container gm-header__inner">
+        <a href="#top" aria-label="Growmetra home">
+          <span class="gm-wordmark gm-wordmark--md gm-wordmark--ink" aria-label="Growmetra">
+            growmetra<span class="gm-wordmark__dot" aria-hidden="true"></span>
+          </span>
+        </a>
+
+        <nav class="gm-nav" aria-label="Primary">
+          <a href="#system" class="gm-nav__link">The system</a>
+          <a href="#speed" class="gm-nav__link">Speed to lead</a>
+          <a href="#compliance" class="gm-nav__link">Compliance</a>
+          <a href="#faq" class="gm-nav__link">FAQ</a>
+        </nav>
+
+        <div class="gm-header__actions">
+          <a href="#book" class="gm-header__cta">Book a 15 min call</a>
+          <button
+            type="button"
+            class="gm-burger"
+            id="gm-burger"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span class="gm-burger__box">
+              <span class="gm-burger__line gm-burger__line--top"></span>
+              <span class="gm-burger__line gm-burger__line--bottom"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="gm-drawer" id="gm-drawer">
+        <div class="gm-drawer__inner">
+          <a href="#system" class="gm-drawer__link">The system</a>
+          <a href="#speed" class="gm-drawer__link">Speed to lead</a>
+          <a href="#compliance" class="gm-drawer__link">Compliance</a>
+          <a href="#faq" class="gm-drawer__link">FAQ</a>
+          <a href="#book" class="gm-drawer__cta">Book a 15 minute call</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== HERO ==================== -->
+      <section id="top" class="gm-hero">
+        <div class="gm-hero__grid gm-grid-paper"></div>
+        <div class="gm-hero__orb gm-hero__orb--left"></div>
+        <div class="gm-hero__orb gm-hero__orb--right"></div>
+
+        <div class="gm-container">
+          <div class="gm-hero__center">
+            <div class="gm-reveal">
+              <span class="gm-pill-badge">
+                <span class="gm-pill-badge__dot"></span>
+                Done-for-you patient acquisition
+              </span>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 80ms;">
+              <h1 class="gm-display gm-hero__title">
+                A unique system meant for
+                <span class="gm-hero__accent">aesthetic clinics</span>
+              </h1>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 140ms;">
+              <p class="gm-hero__sub">
+                Built and engineered specifically for aesthetic clinic growth
+              </p>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 200ms;">
+              <p class="gm-hero__body">
+                Growmetra runs your Meta advertising compliantly attracting high quality leads,
+                calls every lead within minutes, and books them straight into your personalised
+                dashboard &mdash; a complete, done-for-you system so you never lose a patient to a
+                slow follow-up again.
+              </p>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 260ms;">
+              <div class="gm-hero__ctas">
+                <a href="#book" class="gm-btn-primary">
+                  Book a 15 minute call
+                  <span class="gm-btn-primary__arrow">&rarr;</span>
+                </a>
+                <a href="#system" class="gm-btn-secondary">
+                  See how it works
+                </a>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 320ms;">
+              <ul class="gm-trust-list">
+                <li class="gm-trust-item">
+                  <span class="gm-trust-check">&#10003;</span>
+                  Compliant Meta advertising
+                </li>
+                <li class="gm-trust-item">
+                  <span class="gm-trust-check">&#10003;</span>
+                  Every lead called in minutes
+                </li>
+                <li class="gm-trust-item">
+                  <span class="gm-trust-check">&#10003;</span>
+                  Done-for-you booking system
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Dashboard Mockup -->
+          <div class="gm-reveal gm-mockup-wrap" style="transition-delay: 180ms;">
+            <div class="gm-mockup-glow"></div>
+            <div class="gm-mockup">
+              <div class="gm-mockup__chrome">
+                <div class="gm-mockup__dots">
+                  <span class="gm-mockup__dot"></span>
+                  <span class="gm-mockup__dot"></span>
+                  <span class="gm-mockup__dot gm-mockup__dot--brand"></span>
+                  <span class="gm-mockup__title">Your clinic dashboard</span>
+                </div>
+                <span class="gm-mockup__live">Live</span>
+              </div>
+
+              <div class="gm-mockup__body">
+                <div class="gm-mockup__main">
+                  <div class="gm-mockup__head">
+                    <div>
+                      <p class="gm-mockup__kicker">New enquiries</p>
+                      <p class="gm-display gm-mockup__big">
+                        12 <span class="gm-mockup__big-sub">this week</span>
+                      </p>
+                    </div>
+                    <div class="gm-mockup__active-pill">
+                      <span class="gm-mockup__pulse-wrap">
+                        <span class="gm-pulse-ring"></span>
+                        <span class="gm-mockup__pulse-core"></span>
+                      </span>
+                      Auto-calling active
+                    </div>
+                  </div>
+
+                  <div class="gm-chart">
+                    <div class="gm-chart__bars" id="gm-chart-bars">
+                      <div class="gm-chart__col"><div class="gm-chart__bar is-active" style="height: 36.65px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 50.62px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 44.51px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 64.58px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 57.60px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 76.80px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 68.95px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 82.91px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 73.31px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 87.27px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 80.29px;"></div></div>
+                      <div class="gm-chart__col"><div class="gm-chart__bar" style="height: 94.25px;"></div></div>
+                    </div>
+                    <div class="gm-chart__axis">
+                      <span>Mon</span>
+                      <span>Sun</span>
+                    </div>
+                  </div>
+
+                  <div class="gm-leads">
+                    <div class="gm-leads__header">
+                      <span>Lead</span>
+                      <span>Consultation</span>
+                      <span>Status</span>
+                      <span>Response</span>
+                    </div>
+                    <div>
+                      <div class="gm-leads__row">
+                        <div class="gm-leads__person">
+                          <span class="gm-leads__avatar">S</span>
+                          <span class="gm-leads__name">Sarah M.</span>
+                        </div>
+                        <span class="gm-leads__consult">New patient consultation</span>
+                        <span class="gm-status gm-status--booked">Booked</span>
+                        <span class="gm-leads__time">21s</span>
+                      </div>
+                      <div class="gm-leads__row">
+                        <div class="gm-leads__person">
+                          <span class="gm-leads__avatar">P</span>
+                          <span class="gm-leads__name">Priya K.</span>
+                        </div>
+                        <span class="gm-leads__consult">Video consultation</span>
+                        <span class="gm-status gm-status--booked">Booked</span>
+                        <span class="gm-leads__time">28s</span>
+                      </div>
+                      <div class="gm-leads__row">
+                        <div class="gm-leads__person">
+                          <span class="gm-leads__avatar">E</span>
+                          <span class="gm-leads__name">Emma R.</span>
+                        </div>
+                        <span class="gm-leads__consult">In-clinic consultation</span>
+                        <span class="gm-status gm-status--incall">In call</span>
+                        <span class="gm-leads__time">34s</span>
+                      </div>
+                      <div class="gm-leads__row">
+                        <div class="gm-leads__person">
+                          <span class="gm-leads__avatar">J</span>
+                          <span class="gm-leads__name">Jade T.</span>
+                        </div>
+                        <span class="gm-leads__consult">New patient consultation</span>
+                        <span class="gm-status gm-status--called">Called</span>
+                        <span class="gm-leads__time">41s</span>
+                      </div>
+                      <div class="gm-leads__row">
+                        <div class="gm-leads__person">
+                          <span class="gm-leads__avatar">C</span>
+                          <span class="gm-leads__name">Chloe B.</span>
+                        </div>
+                        <span class="gm-leads__consult">Follow-up consultation</span>
+                        <span class="gm-status gm-status--booked">Booked</span>
+                        <span class="gm-leads__time">46s</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="gm-mockup__side">
+                  <p class="gm-mockup__kicker">Speed to lead</p>
+                  <p class="gm-display gm-mockup__speed">34s</p>
+                  <p class="gm-mockup__speed-note">
+                    Average time from enquiry to first phone call.
+                  </p>
+
+                  <div class="gm-mockup__stats">
+                    <div class="gm-mockup__stat">
+                      <span class="gm-mockup__stat-label">Calls made today</span>
+                      <span class="gm-mockup__stat-val">18</span>
+                    </div>
+                    <div class="gm-mockup__stat">
+                      <span class="gm-mockup__stat-label">Consultations booked</span>
+                      <span class="gm-mockup__stat-val">9</span>
+                    </div>
+                    <div class="gm-mockup__stat">
+                      <span class="gm-mockup__stat-label">Missed leads</span>
+                      <span class="gm-mockup__stat-val">0</span>
+                    </div>
+                  </div>
+
+                  <div class="gm-mockup__month">
+                    <p class="gm-mockup__month-kicker">This month</p>
+                    <p class="gm-display gm-mockup__month-val">+34%</p>
+                    <p class="gm-mockup__month-sub">booked consultations</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MARQUEE BAND ==================== -->
+      <div class="gm-band-wrap">
+        <div class="gm-band" aria-hidden="true">
+          <div class="gm-band__track">
+            <span class="gm-band__item"><span class="gm-band__text">Compliant by design</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Called in minutes</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Booked into your dashboard</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Done-for-you</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">No lost patients</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Aesthetic clinics</span><span class="gm-band__sq"></span></span>
+
+            <span class="gm-band__item"><span class="gm-band__text">Compliant by design</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Called in minutes</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Booked into your dashboard</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Done-for-you</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">No lost patients</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Aesthetic clinics</span><span class="gm-band__sq"></span></span>
+
+            <span class="gm-band__item"><span class="gm-band__text">Compliant by design</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Called in minutes</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Booked into your dashboard</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Done-for-you</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">No lost patients</span><span class="gm-band__sq"></span></span>
+            <span class="gm-band__item"><span class="gm-band__text">Aesthetic clinics</span><span class="gm-band__sq"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== THE SYSTEM ==================== -->
+      <section id="system" class="gm-section">
+        <div class="gm-container">
+          <div class="gm-reveal gm-section__intro">
+            <p class="gm-eyebrow">The system</p>
+            <h2 class="gm-display gm-section__title gm-section__title--lg">
+              Three moving parts, one outcome: booked consultations
+            </h2>
+            <p class="gm-section__lead">
+              Everything is connected. When one part fires, the next one starts &mdash; so no enquiry
+              ever sits untouched in an inbox.
+            </p>
+          </div>
+
+          <div class="gm-steps">
+            <div class="gm-reveal" style="transition-delay: 0ms;">
+              <div class="gm-step-card">
+                <div class="gm-step-card__dots gm-dotted"></div>
+                <div class="gm-step-card__inner">
+                  <div class="gm-step-card__top">
+                    <span class="gm-display gm-step-card__num">01</span>
+                    <span class="gm-step-card__pip"></span>
+                  </div>
+                  <h3 class="gm-display gm-step-card__title">Compliant Meta advertising</h3>
+                  <p class="gm-step-card__body">
+                    We build and manage your Meta campaigns, written and reviewed against advertising
+                    rules, so the enquiries arriving in your inbox are genuinely interested and
+                    genuinely reachable.
+                  </p>
+                  <div class="gm-step-card__tags">
+                    <span class="gm-tag">Meta Ads</span>
+                    <span class="gm-tag">Creative</span>
+                    <span class="gm-tag">Audience</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 110ms;">
+              <div class="gm-step-card">
+                <div class="gm-step-card__dots gm-dotted"></div>
+                <div class="gm-step-card__inner">
+                  <div class="gm-step-card__top">
+                    <span class="gm-display gm-step-card__num">02</span>
+                    <span class="gm-step-card__pip"></span>
+                  </div>
+                  <h3 class="gm-display gm-step-card__title">Every lead called within minutes</h3>
+                  <p class="gm-step-card__body">
+                    The moment someone enquires, our system calls them &mdash; not hours later. If
+                    they do not pick up, we call again in 1 hour, then 2 hours, and keep that rhythm
+                    going for 2 days until the conversation actually happens.
+                  </p>
+                  <div class="gm-step-card__tags">
+                    <span class="gm-tag">Instant call</span>
+                    <span class="gm-tag">Re-call in 1hr, then 2hrs</span>
+                    <span class="gm-tag">2-day follow-up</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 220ms;">
+              <div class="gm-step-card">
+                <div class="gm-step-card__dots gm-dotted"></div>
+                <div class="gm-step-card__inner">
+                  <div class="gm-step-card__top">
+                    <span class="gm-display gm-step-card__num">03</span>
+                    <span class="gm-step-card__pip"></span>
+                  </div>
+                  <h3 class="gm-display gm-step-card__title">Booked in for a consultation</h3>
+                  <p class="gm-step-card__body">
+                    Qualified clients get booked in for a consultation, with every detail captured
+                    in your personalised dashboard &mdash; so you walk into the week with a diary
+                    full of the right appointments.
+                  </p>
+                  <div class="gm-step-card__tags">
+                    <span class="gm-tag">Consultations booked</span>
+                    <span class="gm-tag">Live dashboard</span>
+                    <span class="gm-tag">Reporting</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- What's handled for you -->
+          <div class="gm-reveal gm-included">
+            <div class="gm-included__head">
+              <h3 class="gm-display gm-included__title">What&rsquo;s handled for you</h3>
+              <p class="gm-included__sub">No agency guesswork. No software you have to learn.</p>
+            </div>
+
+            <div class="gm-included__grid">
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">Done-for-you ad management</h4>
+                <p class="gm-included__cell-body">
+                  Campaign structure, creative direction, copy and optimisation handled for you.
+                </p>
+              </div>
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">Speed-to-lead automation</h4>
+                <p class="gm-included__cell-body">
+                  Outbound calling &mdash; no answer, no problem. The system calls again.
+                </p>
+              </div>
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">Personalised dashboard</h4>
+                <p class="gm-included__cell-body">
+                  See every lead, call and booked consultation in one clean, live view.
+                </p>
+              </div>
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">No treatment conversations</h4>
+                <p class="gm-included__cell-body">
+                  The system does not talk about treatments &mdash; it only books a consultation.
+                  If a caller wants more information, they can call your front desk.
+                </p>
+              </div>
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">Weekly performance reporting</h4>
+                <p class="gm-included__cell-body">
+                  Plain-English numbers: spend, leads, calls made and consultations booked.
+                </p>
+              </div>
+              <div class="gm-included__cell">
+                <h4 class="gm-included__cell-title">One point of contact</h4>
+                <p class="gm-included__cell-body">
+                  A real person who knows your clinic &mdash; no ticket queues, no account managers
+                  roulette.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SPEED TO LEAD ==================== -->
+      <section id="speed" class="gm-speed">
+        <div class="gm-speed__grid-bg gm-grid-dark"></div>
+        <div class="gm-speed__orb-left"></div>
+        <div class="gm-speed__orb-right"></div>
+
+        <div class="gm-container gm-speed__layout">
+          <div>
+            <div class="gm-reveal">
+              <p class="gm-eyebrow gm-eyebrow--light">Speed to lead</p>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 80ms;">
+              <div class="gm-speed__stat-row">
+                <span class="gm-display gm-speed__21x">21x</span>
+                <span class="gm-speed__21x-caption">more likely to convert</span>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 140ms;">
+              <p class="gm-speed__quote">
+                Leads contacted within 5 minutes are up to 21x more likely to convert. Our system
+                calls them as soon as they enquire - not hours later.
+              </p>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 200ms;">
+              <p class="gm-speed__sub">
+                Most clinics lose patients in the gap between the enquiry and the callback. We
+                close that gap entirely.
+              </p>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 260ms;">
+              <a href="#book" class="gm-speed__cta">Put it in your clinic &rarr;</a>
+            </div>
+          </div>
+
+          <div class="gm-reveal" style="transition-delay: 160ms;">
+            <div class="gm-timeline-card">
+              <p class="gm-timeline-card__kicker">What happens on a new enquiry</p>
+              <ol class="gm-timeline">
+                <li class="gm-timeline__item">
+                  <span class="gm-timeline__line"></span>
+                  <span class="gm-timeline__badge">1</span>
+                  <div>
+                    <p class="gm-timeline__label">Enquiry lands</p>
+                    <p class="gm-timeline__after">We call them straight away &mdash; not hours later</p>
+                  </div>
+                </li>
+                <li class="gm-timeline__item">
+                  <span class="gm-timeline__line"></span>
+                  <span class="gm-timeline__badge">2</span>
+                  <div>
+                    <p class="gm-timeline__label">No answer</p>
+                    <p class="gm-timeline__after">Follow-up in half an hour, then 1 hour, and so on</p>
+                  </div>
+                </li>
+                <li class="gm-timeline__item">
+                  <span class="gm-timeline__line"></span>
+                  <span class="gm-timeline__badge">3</span>
+                  <div>
+                    <p class="gm-timeline__label">They pick up</p>
+                    <p class="gm-timeline__after">Qualified over the phone by the system</p>
+                  </div>
+                </li>
+                <li class="gm-timeline__item">
+                  <span class="gm-timeline__badge">4</span>
+                  <div>
+                    <p class="gm-timeline__label">Booked</p>
+                    <p class="gm-timeline__after">Booked in at the availability of your clinic</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== COMPLIANCE ==================== -->
+      <section id="compliance" class="gm-section">
+        <div class="gm-container gm-compliance__grid">
+          <div class="gm-reveal">
+            <div class="gm-compliance__sticky">
+              <p class="gm-eyebrow">Compliance</p>
+              <h2 class="gm-display gm-section__title gm-section__title--md">
+                Compliance-aware advertising
+              </h2>
+              <p class="gm-compliance__copy">
+                We understand UK advertising rules for aesthetic clinics, including ASA and MHRA
+                restrictions on treatments like Botox &mdash; so your campaigns stay compliant and
+                your reputation stays protected.
+              </p>
+              <div class="gm-compliance__note">
+                <span class="gm-compliance__spark">&#10022;</span>
+                <p class="gm-compliance__note-text">
+                  Aesthetic clinics get shut down on Meta for the wrong creative. We build for the
+                  rules from day one.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="gm-guardrails">
+            <div class="gm-reveal" style="transition-delay: 0ms;">
+              <div class="gm-guardrail">
+                <div class="gm-guardrail__row">
+                  <span class="gm-display gm-guardrail__num">01</span>
+                  <div>
+                    <h3 class="gm-guardrail__title">Restricted treatments handled correctly</h3>
+                    <p class="gm-guardrail__body">
+                      Prescription-only treatments such as Botox are advertised within the rules
+                      &mdash; no price-led promotion, no unrealistic claims.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 110ms;">
+              <div class="gm-guardrail">
+                <div class="gm-guardrail__row">
+                  <span class="gm-display gm-guardrail__num">02</span>
+                  <div>
+                    <h3 class="gm-guardrail__title">ASA &amp; CAP code awareness</h3>
+                    <p class="gm-guardrail__body">
+                      Ads are written with ASA and CAP guidance in mind, including rules around
+                      imagery, testimonials and special offers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 220ms;">
+              <div class="gm-guardrail">
+                <div class="gm-guardrail__row">
+                  <span class="gm-display gm-guardrail__num">03</span>
+                  <div>
+                    <h3 class="gm-guardrail__title">No misleading claims</h3>
+                    <p class="gm-guardrail__body">
+                      We avoid guarantees, before-and-after misuse and anything that could put your
+                      professional reputation at risk.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 340ms;">
+              <div class="gm-treatments-box">
+                <p class="gm-treatments-box__kicker">Built for clinics offering</p>
+                <div class="gm-treatments-box__pills">
+                  <span class="gm-treatment-pill">Anti-wrinkle</span>
+                  <span class="gm-treatment-pill">Dermal fillers</span>
+                  <span class="gm-treatment-pill">Skin boosters</span>
+                  <span class="gm-treatment-pill">Polynucleotides</span>
+                  <span class="gm-treatment-pill">Medical skincare</span>
+                  <span class="gm-treatment-pill">Laser &amp; IPL</span>
+                  <span class="gm-treatment-pill">Microneedling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FIT CHECK ==================== -->
+      <section class="gm-fit-section">
+        <div class="gm-container">
+          <div class="gm-reveal gm-fit__intro">
+            <p class="gm-eyebrow">Fit check</p>
+            <h2 class="gm-display gm-section__title gm-section__title--md">
+              We are built for a specific type of clinic
+            </h2>
+          </div>
+
+          <div class="gm-fit__grid">
+            <div class="gm-reveal">
+              <div class="gm-fit-card gm-fit-card--yes">
+                <div class="gm-fit-card__head">
+                  <span class="gm-fit-card__icon gm-fit-card__icon--yes">&#10003;</span>
+                  <h3 class="gm-display gm-fit-card__title">Likely a strong fit</h3>
+                </div>
+                <ul class="gm-fit-card__list">
+                  <li class="gm-fit-card__item">
+                    <span class="gm-fit-card__bullet"></span>
+                    You run an aesthetic or skin clinic
+                  </li>
+                  <li class="gm-fit-card__item">
+                    <span class="gm-fit-card__bullet"></span>
+                    Enquiries come in faster than you can chase them
+                  </li>
+                  <li class="gm-fit-card__item">
+                    <span class="gm-fit-card__bullet"></span>
+                    You want consultations booked, not just clicks
+                  </li>
+                  <li class="gm-fit-card__item">
+                    <span class="gm-fit-card__bullet"></span>
+                    You care about protecting your professional reputation
+                  </li>
+                  <li class="gm-fit-card__item">
+                    <span class="gm-fit-card__bullet"></span>
+                    You would rather have the whole thing handled for you
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="gm-reveal" style="transition-delay: 110ms;">
+              <div class="gm-fit-card gm-fit-card--no">
+                <div class="gm-fit-card__head">
+                  <span class="gm-fit-card__icon gm-fit-card__icon--no">&#10005;</span>
+                  <h3 class="gm-display gm-fit-card__title gm-fit-card__title--muted">
+                    Probably not a fit
+                  </h3>
+                </div>
+                <ul class="gm-fit-card__list">
+                  <li class="gm-fit-card__item gm-fit-card__item--muted">
+                    <span class="gm-fit-card__bullet gm-fit-card__bullet--muted"></span>
+                    You only want cheap leads, whatever the compliance risk
+                  </li>
+                  <li class="gm-fit-card__item gm-fit-card__item--muted">
+                    <span class="gm-fit-card__bullet gm-fit-card__bullet--muted"></span>
+                    You have no capacity to take on new consultations
+                  </li>
+                  <li class="gm-fit-card__item gm-fit-card__item--muted">
+                    <span class="gm-fit-card__bullet gm-fit-card__bullet--muted"></span>
+                    You want to run the advertising entirely in-house
+                  </li>
+                  <li class="gm-fit-card__item gm-fit-card__item--muted">
+                    <span class="gm-fit-card__bullet gm-fit-card__bullet--muted"></span>
+                    You need results overnight with no ramp-up period
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="gm-reveal" style="transition-delay: 160ms;">
+            <div class="gm-fit-banner">
+              <p class="gm-display gm-fit-banner__text">
+                Never lose a patient to a slow follow-up again.
+              </p>
+              <a href="#book" class="gm-fit-banner__btn">Book a 15 minute call &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FAQ ==================== -->
+      <section id="faq" class="gm-section">
+        <div class="gm-container gm-faq__grid">
+          <div class="gm-reveal">
+            <p class="gm-eyebrow">FAQ</p>
+            <h2 class="gm-display gm-section__title gm-section__title--sm">
+              Questions, answered plainly
+            </h2>
+            <p class="gm-faq__call">
+              Anything else? Call
+              <a href="tel:+442038641574" class="gm-faq__call-link">+44 20 3864 1574</a>.
+            </p>
+          </div>
+
+          <div class="gm-accordion" id="gm-accordion">
+            <div class="gm-accordion__item is-open">
+              <button type="button" class="gm-accordion__btn" aria-expanded="true">
+                <span class="gm-accordion__q">What exactly does Growmetra do?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  Growmetra is a done-for-you patient acquisition system for aesthetic clinics. We
+                  run compliant Meta advertising to attract high quality leads, call every lead
+                  within minutes of them enquiring, and book qualified conversations straight into
+                  your personalised dashboard.
+                </p>
+              </div>
+            </div>
+
+            <div class="gm-accordion__item">
+              <button type="button" class="gm-accordion__btn" aria-expanded="false">
+                <span class="gm-accordion__q">How quickly are leads actually contacted?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  Enquiries are contacted within a minute. If nobody answers, another call-back is
+                  initiated 30 mins later, then 1 hr, then 2 hrs &mdash; and that sequence repeats
+                  for 2 days until the conversation happens.
+                </p>
+              </div>
+            </div>
+
+            <div class="gm-accordion__item">
+              <button type="button" class="gm-accordion__btn" aria-expanded="false">
+                <span class="gm-accordion__q">Will my advertising stay compliant?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  Yes. Campaigns are written and reviewed with advertising rules in mind, including
+                  ASA and MHRA restrictions on treatments like Botox. We avoid price-led promotion
+                  of prescription-only treatments, misleading claims and risky creative so your
+                  reputation stays protected.
+                </p>
+              </div>
+            </div>
+
+            <div class="gm-accordion__item">
+              <button type="button" class="gm-accordion__btn" aria-expanded="false">
+                <span class="gm-accordion__q">Do I have to learn new software?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  No. You get a personalised dashboard that shows every lead, every call and every
+                  booked consultation. There is nothing for you or your front desk to manage &mdash;
+                  we handle the whole flow.
+                </p>
+              </div>
+            </div>
+
+            <div class="gm-accordion__item">
+              <button type="button" class="gm-accordion__btn" aria-expanded="false">
+                <span class="gm-accordion__q">Which clinics is this for?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  Aesthetic and skin clinics offering treatments such as anti-wrinkle, dermal
+                  fillers, skin boosters, medical skincare, laser and microneedling. If your growth
+                  depends on booked consultations, it applies.
+                </p>
+              </div>
+            </div>
+
+            <div class="gm-accordion__item">
+              <button type="button" class="gm-accordion__btn" aria-expanded="false">
+                <span class="gm-accordion__q">What happens on the 15 minute call?</span>
+                <span class="gm-accordion__icon" aria-hidden="true">
+                  <span class="gm-accordion__plus-h"></span>
+                  <span class="gm-accordion__plus-v"></span>
+                </span>
+              </button>
+              <div class="gm-accordion__panel">
+                <p class="gm-accordion__a">
+                  We look at how your enquiries are currently handled, where leads are slipping
+                  through, and whether the Growmetra system is a fit for your clinic. No pressure
+                  and no hard sell &mdash; if it is not right for you, we will say so.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BOOKING ==================== -->
+      <section id="book" class="gm-booking">
+        <div class="gm-booking__grid-bg gm-grid-paper"></div>
+        <div class="gm-booking__orb"></div>
+
+        <div class="gm-container">
+          <div class="gm-reveal gm-booking__head">
+            <p class="gm-eyebrow">Next step</p>
+            <h2 class="gm-display gm-booking__title">
+              See how it works for your clinic -
+              <span style="color: var(--gm-brand-dark);">Book a 15 minute call</span>
+            </h2>
+            <p class="gm-booking__sub">
+              A short, practical conversation about your clinic, your treatments and how many
+              enquiries you are currently losing to slow follow-up.
+            </p>
+          </div>
+
+          <div class="gm-reveal gm-booking__card-wrap" style="transition-delay: 140ms;">
+            <div class="gm-booking__card">
+              <div class="gm-booking__bar">
+                <div class="gm-booking__bar-left">
+                  <span class="gm-booking__bar-dot"></span>
+                  <span class="gm-booking__bar-title">Pick a time that suits you</span>
+                </div>
+                <span class="gm-booking__bar-meta">15 minutes &middot; Online</span>
+              </div>
+
+              <div style="width: 100%;">
+                <iframe
+                  src="https://api.leadconnectorhq.com/widget/booking/1oXI7n0HcWmm0V4kw4Ks"
+                  allow="payment"
+                  title="Book a 15 minute call with Growmetra"
+                  style="width: 100%; border: none; overflow: hidden; min-height: 720px;"
+                  scrolling="no"
+                  id="1oXI7n0HcWmm0V4kw4Ks_1797437400096"
+                ></iframe>
+                <script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
+              </div>
+            </div>
+          </div>
+
+          <div class="gm-reveal gm-questions" style="transition-delay: 200ms;">
+            <div class="gm-questions__box">
+              <div class="gm-questions__left">
+                <span class="gm-questions__icon">?</span>
+                <p class="gm-questions__label">Have any quick questions?</p>
+              </div>
+              <div class="gm-questions__links">
+                <a href="tel:+442038641574" class="gm-questions__link">+44 20 3864 1574</a>
+                <span class="gm-questions__sep" aria-hidden="true"></span>
+                <a href="mailto:arthur@growmetra.com" class="gm-questions__link">arthur@growmetra.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="gm-footer">
+      <div class="gm-container">
+        <div class="gm-reveal gm-footer__top">
+          <div class="gm-footer__brand">
+            <span class="gm-wordmark gm-wordmark--lg gm-wordmark--light" aria-label="Growmetra">
+              growmetra<span class="gm-wordmark__dot" aria-hidden="true"></span>
+            </span>
+            <p class="gm-footer__desc">
+              Built and engineered specifically for aesthetic clinic growth. Compliant Meta
+              advertising, instant lead calls and a dashboard that shows you everything.
+            </p>
+          </div>
+
+          <div class="gm-footer__cols">
+            <div>
+              <p class="gm-footer__col-title">Explore</p>
+              <ul class="gm-footer__list">
+                <li><a href="#system" class="gm-footer__link">The system</a></li>
+                <li><a href="#speed" class="gm-footer__link">Speed to lead</a></li>
+                <li><a href="#compliance" class="gm-footer__link">Compliance</a></li>
+                <li><a href="#faq" class="gm-footer__link">FAQ</a></li>
+                <li><a href="#book" class="gm-footer__link">Book a call</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="gm-footer__col-title">Contact</p>
+              <ul class="gm-footer__list">
+                <li><a href="tel:+442038641574" class="gm-footer__link">+44 20 3864 1574</a></li>
+                <li><a href="mailto:arthur@growmetra.com" class="gm-footer__link">arthur@growmetra.com</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="gm-footer__bottom">
+          <p class="gm-footer__copy">
+            &copy; <span id="gm-year">2026</span> Growmetra. All rights reserved.
+          </p>
+          <p class="gm-footer__copy">
+            Aesthetic clinic growth, handled.<span class="gm-footer__dot" aria-hidden="true"></span>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("gm-site");
+      if (!root) return;
+
+      /* 1. Sticky frosted header + mobile menu drawer */
+      var header = document.getElementById("gm-header");
+      var burger = document.getElementById("gm-burger");
+      var drawer = document.getElementById("gm-drawer");
+      var menuOpen = false;
+
+      function updateScroll() {
+        if (!header) return;
+        var rectTop = root.getBoundingClientRect().top;
+        if (window.scrollY > 12 || rectTop < -12) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      }
+
+      function setMenu(open) {
+        menuOpen = open;
+        if (!header || !burger) return;
+        if (open) {
+          header.classList.add("is-menu-open");
+          burger.setAttribute("aria-expanded", "true");
+        } else {
+          header.classList.remove("is-menu-open");
+          burger.setAttribute("aria-expanded", "false");
+        }
+      }
+
+      updateScroll();
+      window.addEventListener("scroll", updateScroll, { passive: true });
+
+      if (burger) {
+        burger.addEventListener("click", function () {
+          setMenu(!menuOpen);
+        });
+      }
+
+      if (drawer) {
+        var drawerLinks = drawer.querySelectorAll("a");
+        for (var i = 0; i < drawerLinks.length; i++) {
+          drawerLinks[i].addEventListener("click", function () {
+            setMenu(false);
+          });
+        }
+      }
+
+      /* 2. Smooth anchor scrolling (safe inside standard HTML embed boxes) */
+      var anchors = root.querySelectorAll('a[href^="#"]');
+      for (var a = 0; a < anchors.length; a++) {
+        anchors[a].addEventListener("click", function (e) {
+          var targetId = this.getAttribute("href");
+          if (!targetId || targetId === "#") return;
+          var targetEl = root.querySelector(targetId) || document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            var offset = targetId === "#top" ? 0 : 76;
+            var y = targetEl.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+          }
+        });
+      }
+
+      /* 3. Live dashboard bar chart highlight cycle */
+      var chartWrap = document.getElementById("gm-chart-bars");
+      if (chartWrap) {
+        var barEls = chartWrap.querySelectorAll(".gm-chart__bar");
+        var tick = 0;
+        if (barEls.length > 0) {
+          setInterval(function () {
+            barEls[tick].classList.remove("is-active");
+            tick = (tick + 1) % barEls.length;
+            barEls[tick].classList.add("is-active");
+          }, 1800);
+        }
+      }
+
+      /* 4. Scroll-reveal animations (with embed-safe fallback) */
+      var reveals = root.querySelectorAll(".gm-reveal");
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            for (var r = 0; r < entries.length; r++) {
+              if (entries[r].isIntersecting) {
+                entries[r].target.classList.add("is-visible");
+                observer.unobserve(entries[r].target);
+              }
+            }
+          },
+          { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+        );
+        for (var k = 0; k < reveals.length; k++) {
+          observer.observe(reveals[k]);
+        }
+      } else {
+        for (var m = 0; m < reveals.length; m++) {
+          reveals[m].classList.add("is-visible");
+        }
+      }
+
+      /* 5. FAQ accordion */
+      var acc = document.getElementById("gm-accordion");
+      if (acc) {
+        var items = acc.querySelectorAll(".gm-accordion__item");
+        for (var q = 0; q < items.length; q++) {
+          (function (item) {
+            var btn = item.querySelector(".gm-accordion__btn");
+            if (!btn) return;
+            btn.addEventListener("click", function () {
+              var isOpen = item.classList.contains("is-open");
+              for (var j = 0; j < items.length; j++) {
+                items[j].classList.remove("is-open");
+                var otherBtn = items[j].querySelector(".gm-accordion__btn");
+                if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+              }
+              if (!isOpen) {
+                item.classList.add("is-open");
+                btn.setAttribute("aria-expanded", "true");
+              }
+            });
+          })(items[q]);
+        }
+      }
+
+      /* 6. Dynamic footer year */
+      var yearEl = document.getElementById("gm-year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+    })();
+  </script>
+</body>
+</html>
